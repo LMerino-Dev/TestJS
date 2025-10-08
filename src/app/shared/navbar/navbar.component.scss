@@ -1,0 +1,19 @@
+.navbar {
+  padding: 0px 10px;
+  border-bottom: 2px solid black;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+}
+
+.icon-home {
+  display: inline-block;
+  width: 25px;
+  height: 25px;
+  background-color: black;
+  mask: url("/hogar.svg");
+  mask-repeat: no-repeat;
+  mask-position: center;
+  mask-size: contain;
+  margin-right: 15px;
+}

@@ -1,0 +1,9 @@
+<div class="grid">
+  <div
+    class="item-card"
+    *ngFor="let item of listOptions"
+    [routerLink]="[item.url]"
+  >
+    <h3>{{ item.title }}</h3>
+  </div>
+</div>
