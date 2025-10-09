@@ -1,2 +1,13 @@
 <app-navbar [title]="'Observables'" />
-<p>observables works!</p>
+
+<h3>COLD OBSERVABLE</h3>
+<p>ID: {{ (postData$ | async)?.id }}</p>
+<p>USER ID: {{ (postData$ | async)?.userId }}</p>
+<p>TITULO: {{ (postData$ | async)?.title }}</p>
+<p>BODY: {{ (postData$ | async)?.body }}</p>
+<hr />
+
+<h3>HOT OBSERVABLE</h3>
+<p>MSG: {{ subjectMsg$ | async }}</p>
+<app-sub-component />
+<button (click)="updateMsg('NUEVO MSG')">CHANGE MSG</button>
