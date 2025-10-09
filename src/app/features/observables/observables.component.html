@@ -10,4 +10,5 @@
 <h3>HOT OBSERVABLE</h3>
 <p>MSG: {{ subjectMsg$ | async }}</p>
 <app-sub-component />
-<button (click)="updateMsg('NUEVO MSG')">CHANGE MSG</button>
+<input type="text" name="msg" id="msg" [(ngModel)]="msg" />
+<button (click)="updateMsg()">UPDATE MSG</button>
