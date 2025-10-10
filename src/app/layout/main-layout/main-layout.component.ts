@@ -14,5 +14,8 @@ interface options {
   styleUrl: './main-layout.component.scss',
 })
 export class MainLayoutComponent {
-  listOptions: options[] = [{ title: 'Observable', url: '/observables' }];
+  listOptions: options[] = [
+    { title: 'Observable', url: '/observables' },
+    { title: 'Decorators Test', url: '/decorators-test' },
+  ];
 }
